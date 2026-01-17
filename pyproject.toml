@@ -1,0 +1,9 @@
+[project]
+name = "hooplights"
+version = "0.1.0"
+description = "Simple script for fetching highlights from Hoopla"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.32.5",
+]
